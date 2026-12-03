@@ -28,7 +28,7 @@ Full case studies, live demos, and the contribution pulse → **[tejas-melkote.v
 
 | | |
 | --- | --- |
-| **GitHub (last 12 months)** | **2,763** contributions — `2,737` on [@TejasMelkote](https://github.com/TejasMelkote) + `26` on [@Tejasdagr8](https://github.com/Tejasdagr8) (GitHub GraphQL) |
+| **GitHub (last 12 months)** | **2,786** contributions — `2,760` on [@TejasMelkote](https://github.com/TejasMelkote) + `26` on [@Tejasdagr8](https://github.com/Tejasdagr8) (GitHub GraphQL) |
 | **SuperAGI** | SDE intern · Email & WhatsApp campaign features · **15+** production PRs · Go, Rails, Vue, Jenkins, ArgoCD |
 | **TatvaOps** | Full-stack / AI · [Vantage](https://vantage.withtatva.ai/) + [TasteIQ](https://devtasteiq.withtatva.ai/) in production |
 | **Research** | [arXiv:2602.21947](https://arxiv.org/abs/2602.21947) · Sci-FM @ COLM 2026 · 15.9% calibrated coverage |
@@ -40,16 +40,16 @@ Full case studies, live demos, and the contribution pulse → **[tejas-melkote.v
 ## Contributions (verified)
 
 <p align="center">
-  <img src="./assets/contributions.svg" width="100%" alt="2,763 verified GitHub contributions" />
+  <img src="./assets/contributions.svg" width="100%" alt="2,786 verified GitHub contributions" />
 </p>
 
 Totals from GitHub’s contribution calendar GraphQL API (includes private activity when the authenticated token allows). No third-party “stats card” estimates.
 
 | Account | Role | Contributions (12 mo) |
 | --- | --- | ---: |
-| [@TejasMelkote](https://github.com/TejasMelkote) | work | 2,737 |
+| [@TejasMelkote](https://github.com/TejasMelkote) | work | 2,760 |
 | [@Tejasdagr8](https://github.com/Tejasdagr8) | personal | 26 |
-| **Combined** | | **2,763** |
+| **Combined** | | **2,786** |
 
 Live UI → [portfolio GitHub pulse](https://tejas-melkote.vercel.app/)
 
